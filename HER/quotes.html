@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Love Quotes</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(to right, #ffdde1, #ee9ca7);
+      font-family: 'Arial', sans-serif;
+      color: #fff;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    /* Quotes fading one by one */
+    .quote {
+      position: absolute;
+      font-size: 1.8em;
+      font-style: italic;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.4);
+      opacity: 0;
+      animation: fadeQuotes 36s infinite;
+    }
+
+    /* Spread out timing (each quote lasts ~6 seconds) */
+    .quote:nth-child(1) { animation-delay: 0s; }
+    .quote:nth-child(2) { animation-delay: 6s; }
+    .quote:nth-child(3) { animation-delay: 12s; }
+    .quote:nth-child(4) { animation-delay: 18s; }
+    .quote:nth-child(5) { animation-delay: 24s; }
+    .quote:nth-child(6) { animation-delay: 30s; }
+
+    @keyframes fadeQuotes {
+      0% { opacity: 0; transform: scale(0.9); }
+      10% { opacity: 1; transform: scale(1); }
+      25% { opacity: 1; }
+      35% { opacity: 0; transform: scale(1.05); }
+      100% { opacity: 0; }
+    }
+
+    /* Return button */
+    button {
+      margin-top: 300px;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 25px;
+      background: #fff;
+      color: #e75480;
+      font-size: 1em;
+      cursor: pointer;
+      transition: 0.5s;
+      position: relative;
+      z-index: 10;
+    }
+
+    button:hover {
+      background: #ffd1dc;
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Quotes -->
+  <div class="quote">✨ "There is my star. Shining as always"</div>
+  <div class="quote">🌹 "The best decision I ever made was coming across you."</div>
+  <div class="quote">✨ "No day ever passes without you in my thoughts."</div>
+  <div class="quote">💕 "It's just so different with you."</div>
+  <div class="quote">🤭 "We cannot forget your beautiful eyes that I can't stop staring at."</div>
+  <div class="quote">💎 "Forever isn’t long enough with you."</div>
+
+  <!-- Return Button -->
+  <button onclick="window.location.href='boxes.html'">⬅️ Return</button>
+
+</body>
+</html>

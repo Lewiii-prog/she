@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Special Choices 💖</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: 'Arial', sans-serif;
+      background: linear-gradient(135deg, #fbc2eb, #a6c1ee);
+      color: #fff;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, 200px);
+      grid-gap: 40px;
+    }
+
+    .box {
+      background: rgba(255,255,255,0.15);
+      border-radius: 20px;
+      padding: 40px 20px;
+      text-align: center;
+      font-size: 1.3em;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+    }
+
+    .box:hover {
+      transform: scale(1.08);
+      background: rgba(255,255,255,0.25);
+    }
+
+    .box span {
+      display: block;
+      font-size: 2em;
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="grid">
+    <div class="box" onclick="location.href='gallery.html'">
+      <span>📸</span> Our Gallery
+    </div>
+    <div class="box" onclick="location.href='lovemessage.html'">
+      <span>💌</span> Love Message
+    </div>
+    <div class="box" onclick="location.href='todolist.html'">
+      <span>✅</span> To-Do List
+    </div>
+    <div class="box" onclick="location.href='quotes.html'">
+      <span>🌸</span> Quotes
+    </div>
+  </div>
+
+</body>
+</html>
